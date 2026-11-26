@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "name": "Oversized Essential Tee",
+    "category": "Men",
+    "price": 29,
+    "oldPrice": 39,
+    "rating": 4.8,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "Heavyweight 240gsm cotton tee with a relaxed oversized fit.",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80",
+      "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=800&q=80"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Tailored Wool Blazer",
+    "category": "Men",
+    "price": 189,
+    "oldPrice": null,
+    "rating": 4.9,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=800&q=80",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "Italian wool-blend blazer, structured shoulders, modern slim cut.",
+    "images": [
+      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Satin Slip Dress",
+    "category": "Women",
+    "price": 119,
+    "oldPrice": 149,
+    "rating": 4.7,
+    "badge": "Sale",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": "Fluid satin midi dress with adjustable straps.",
+    "images": [
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&q=80"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Cropped Denim Jacket",
+    "category": "Women",
+    "price": 89,
+    "oldPrice": null,
+    "rating": 4.6,
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?w=800&q=80",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": "Washed rigid denim with a cropped boxy silhouette.",
+    "images": []
+  },
+  {
+    "id": 5,
+    "name": "Cargo Utility Pants",
+    "category": "Men",
+    "price": 79,
+    "oldPrice": 95,
+    "rating": 4.5,
+    "badge": "Sale",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "description": "Relaxed cargo pants in durable cotton twill.",
+    "images": [
+      "https://images.unsplash.com/photo-1517438476312-10d79c077509?w=800&q=80"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Ribbed Knit Set",
+    "category": "Women",
+    "price": 99,
+    "oldPrice": null,
+    "rating": 4.8,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "description": "Soft ribbed knit top and skirt co-ord.",
+    "images": []
+  },
+  {
+    "id": 7,
+    "name": "Leather Crossbody Bag",
+    "category": "Accessories",
+    "price": 139,
+    "oldPrice": null,
+    "rating": 4.9,
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80",
+    "sizes": [
+      "One Size"
+    ],
+    "description": "Full-grain leather bag with gold-tone hardware.",
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800&q=80"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Minimal Leather Sneakers",
+    "category": "Accessories",
+    "price": 119,
+    "oldPrice": 139,
+    "rating": 4.7,
+    "badge": "Sale",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "description": "Clean white leather sneakers with cushioned sole.",
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&q=80"
+    ]
+  }
+]
